@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [11.1.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.0.0...alp-node%4011.1.0) (2026-12-05)
+
+### Features
+
+* **deps:** support router-segments 13 ([#775](https://github.com/christophehurpeau/alp/issues/775))
+* **deps:** update dependency intl-messageformat to v12 ([#703](https://github.com/christophehurpeau/alp/issues/703))
+* **deps:** update dependency koa to ^3.3.0 ([#755](https://github.com/christophehurpeau/alp/issues/755))
+* **deps:** update dependency koa-compress to ^5.3.0 ([#761](https://github.com/christophehurpeau/alp/issues/761))
+
+### Bug Fixes
+
+* **deps:** update dependency intl-messageformat to ^12.1.5 ([#760](https://github.com/christophehurpeau/alp/issues/760))
+
 ## [11.0.0](https://github.com/christophehurpeau/alp/compare/alp-node@10.1.1...alp-node@11.0.0) (2026-07-14)
 
 ### ⚠ BREAKING CHANGES

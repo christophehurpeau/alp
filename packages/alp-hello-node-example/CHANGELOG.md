@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.1.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4014.0.0...alp-hello-node-example%4014.1.0) (2026-12-05)
+
+### Features
+
+* **deps:** support router-segments 13 ([#775](https://github.com/christophehurpeau/alp/issues/775))
+* **deps:** update dependency liwi-mongo to v13.4.0 ([#733](https://github.com/christophehurpeau/alp/issues/733))
+
+### Bug Fixes
+
+* **deps:** update dependency liwi-mongo to v13.1.1 ([#722](https://github.com/christophehurpeau/alp/issues/722))
+* **deps:** update dependency router-segments to v12.2.2 ([#759](https://github.com/christophehurpeau/alp/issues/759))
+
+Version bump for dependency: alp-node
+Version bump for dependency: alp-node-auth
+Version bump for dependency: alp-rollup-plugin-config
+
+
 ## [14.0.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example@13.1.1...alp-hello-node-example@14.0.0) (2026-07-14)
 
 ### ⚠ BREAKING CHANGES

@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.1.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.0.0...alp-migrations%4013.1.0) (2026-12-05)
+
+### Features
+
+* **deps:** support router-segments 13 ([#775](https://github.com/christophehurpeau/alp/issues/775))
+* **deps:** update dependency liwi-mongo to v13.4.0 ([#733](https://github.com/christophehurpeau/alp/issues/733))
+
+### Bug Fixes
+
+* **deps:** update dependency liwi-mongo to v13.1.1 ([#722](https://github.com/christophehurpeau/alp/issues/722))
+* **deps:** update dependency router-segments to v12.2.2 ([#759](https://github.com/christophehurpeau/alp/issues/759))
+* **deps:** update dependency semver to ^7.8.6 ([#752](https://github.com/christophehurpeau/alp/issues/752))
+
+Version bump for dependency: alp-node
+
+
 ## [13.0.0](https://github.com/christophehurpeau/alp/compare/alp-migrations@12.1.1...alp-migrations@13.0.0) (2026-07-14)
 
 ### Features

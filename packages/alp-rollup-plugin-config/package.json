@@ -1,6 +1,6 @@
 {
   "name": "alp-rollup-plugin-config",
-  "version": "4.1.1",
+  "version": "4.2.0",
   "description": "rollup plugin to transform yaml config files to json",
   "keywords": [],
   "homepage": "https://github.com/christophehurpeau/alp",
