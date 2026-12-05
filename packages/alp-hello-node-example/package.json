@@ -41,7 +41,7 @@
     "liwi-mongo": "13.4.0",
     "nightingale-app-console": "18.2.0",
     "nightingale-web-processor": "18.2.0",
-    "router-segments": "12.2.2"
+    "router-segments": "13.0.0"
   },
   "devDependencies": {
     "@pob/rollup-esbuild": "11.6.0",
