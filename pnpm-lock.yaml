@@ -10,10 +10,10 @@ importers:
     devDependencies:
       '@pob/eslint-config':
         specifier: 68.7.0
-        version: 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(typescript@7.0.2)
+        version: 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       '@pob/eslint-config-typescript-react':
         specifier: 68.8.0
-        version: 68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(typescript@7.0.2)
+        version: 68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       '@pob/rollup-esbuild':
         specifier: 11.6.0
         version: 11.6.0(@typescript/typescript6@6.0.2)
@@ -73,8 +73,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node-auth
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       nightingale-app-console:
         specifier: 18.2.0
         version: 18.2.0
@@ -129,8 +129,8 @@ importers:
         specifier: npm:typescript@7.0.2
         version: typescript@7.0.2
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       router-segments:
         specifier: 12.2.2
         version: 12.2.2
@@ -233,8 +233,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       router-segments:
         specifier: 12.2.2
         version: 12.2.2
@@ -2286,16 +2286,16 @@ packages:
     engines: {node: '>=22.22.1'}
     hasBin: true
 
-  liwi-mongo@13.4.0:
-    resolution: {integrity: sha512-xz7newpsOg5RBy30zhny77+2svxTDCRGwIhZEjRcO4b5eU55EccEVe8CjVd5S0zuDsF1OWnp1u/lkiU+lGsGKg==}
+  liwi-mongo@15.2.0:
+    resolution: {integrity: sha512-fhrGS4NbXd4/Rdkmme4Uikf/RlUuh/Lt9Q+3mtDA4iC2MVD88Dh5VZSWTjHgBUNKT2PHsFdfJmoo6oIk9v+Xjg==}
     engines: {node: '>=22.18.0'}
 
-  liwi-store@13.4.0:
-    resolution: {integrity: sha512-zLc63GQiq6qmnDT8ggfduSG0vn32g/MmNpsgo6xqJNulUJnP85LT+hyfzTOvFLufmQl86qViXdU+pBgI9JEf2w==}
+  liwi-store@15.1.0:
+    resolution: {integrity: sha512-cFyJd8OO+zvHJNx52Nap7D8BPS1JjRiQWlXRRCqoJeL4hWqHQl/tLw6JnvXQhCdNypU97CJ4m2b4U0sEgiu8QQ==}
     engines: {node: '>=22.18.0'}
 
-  liwi-subscribe-store@13.4.0:
-    resolution: {integrity: sha512-HGUWcKeFDwlWRYsfLl3EnwDJBLdTGuDGCD0EVdNKRbxsGGoFMy+taFRrjOFxkH2jXYWxKR7p8fGdlRI0NTW1TQ==}
+  liwi-subscribe-store@15.1.0:
+    resolution: {integrity: sha512-61/wGxIGLWWCw8WUk3tR6jwQNO9jb6lXYRqWUgW3uq1KrYYon7SSbqb4K1Vpm0Y4BcUm7o6Ia81KNELnOFRWdQ==}
     engines: {node: '>=22.18.0'}
 
   locate-path@6.0.0:
@@ -2423,8 +2423,8 @@ packages:
     resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
     engines: {node: '>=18'}
 
-  mingo@6.2.7:
-    resolution: {integrity: sha512-r+yKmrZ+6SjwGxSot+/3S8sP9+LCxWNueR6xppMx7BzV60OegjbeklWAf/UveyQi8PDW8g/mwrQSHZVY/5jBJQ==}
+  mingo@7.2.8:
+    resolution: {integrity: sha512-b17UoITSl4aT6/6EYHFwX4V3ljbWaEwb2hg7cWFQSZn2oW/V/eJCzmZUKbWZsSEMoxKfa/r/Q5x7nZE9L59iQA==}
 
   minimatch@11.0.8:
     resolution: {integrity: sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==}
@@ -2801,11 +2801,6 @@ packages:
     engines: {node: '>=18.12'}
     peerDependencies:
       typescript: '>=4.8.4'
-
-  ts-declaration-location@1.0.7:
-    resolution: {integrity: sha512-EDyGAwH1gO0Ausm9gV6T2nUvBgXT5kGoCMJPllOaooZ+4VvJiKBdZE7wK18N1deEowhcUptS+5GXZK8U/fvpwA==}
-    peerDependencies:
-      typescript: '>=4.0.0'
 
   ts-pattern@5.9.2:
     resolution: {integrity: sha512-qAf+7M7Jjk7uebZeIo9uEzyintfuRtgHdzM9dqxRKcMi2dt76Ec+FH2wW3bnU9TuGLkZIJLoLs7cCQnU7Tu8ig==}
@@ -3386,9 +3381,9 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.96.0':
     optional: true
 
-  '@pob/eslint-config-typescript-react@68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(typescript@7.0.2)':
+  '@pob/eslint-config-typescript-react@68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)':
     dependencies:
-      '@pob/eslint-config': 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(typescript@7.0.2)
+      '@pob/eslint-config': 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       eslint: 10.16.0
       eslint-plugin-import-x: 4.18.1(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(eslint@10.16.0)
       eslint-plugin-react-x: 5.30.8(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
@@ -3400,7 +3395,7 @@ snapshots:
       - supports-color
       - ts-declaration-location
 
-  '@pob/eslint-config@68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(typescript@7.0.2)':
+  '@pob/eslint-config@68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)':
     dependencies:
       '@eslint/json': 2.1.1
       '@pob/eslint-plugin': 67.5.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)
@@ -3408,7 +3403,7 @@ snapshots:
       check-package-dependencies: 13.3.0(eslint@10.16.0)
       eslint: 10.16.0
       eslint-plugin-import-x: 4.18.1(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(eslint@10.16.0)
-      eslint-plugin-n: 18.6.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))
+      eslint-plugin-n: 18.6.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)
       eslint-plugin-regexp: 3.3.3(eslint@10.16.0)
       eslint-plugin-unicorn: 79.0.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)
     optionalDependencies:
@@ -4254,7 +4249,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-n@18.6.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2)):
+  eslint-plugin-n@18.6.0(@typescript/typescript6@6.0.2)(eslint@10.16.0):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0)
       enhanced-resolve: 5.24.1
@@ -4267,7 +4262,6 @@ snapshots:
       js-yaml: 5.5.0
       semver: 7.8.6
     optionalDependencies:
-      ts-declaration-location: 1.0.7(@typescript/typescript6@6.0.2)
       typescript: '@typescript/typescript6@6.0.2'
 
   eslint-plugin-react-x@5.30.8(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2):
@@ -4676,11 +4670,11 @@ snapshots:
     optionalDependencies:
       yaml: 2.9.1
 
-  liwi-mongo@13.4.0:
+  liwi-mongo@15.2.0:
     dependencies:
-      liwi-store: 13.4.0
-      liwi-subscribe-store: 13.4.0
-      mingo: 6.2.7
+      liwi-store: 15.1.0
+      liwi-subscribe-store: 15.1.0
+      mingo: 7.2.8
       mongodb: 7.8.0
       nightingale-logger: 18.2.0
     transitivePeerDependencies:
@@ -4692,11 +4686,11 @@ snapshots:
       - snappy
       - socks
 
-  liwi-store@13.4.0: {}
+  liwi-store@15.1.0: {}
 
-  liwi-subscribe-store@13.4.0:
+  liwi-subscribe-store@15.1.0:
     dependencies:
-      liwi-store: 13.4.0
+      liwi-store: 15.1.0
 
   locate-path@6.0.0:
     dependencies:
@@ -4874,7 +4868,7 @@ snapshots:
     dependencies:
       mime-db: 1.54.0
 
-  mingo@6.2.7: {}
+  mingo@7.2.8: {}
 
   minimatch@11.0.8:
     dependencies:
@@ -5249,12 +5243,6 @@ snapshots:
   ts-api-utils@2.5.0(@typescript/typescript6@6.0.2):
     dependencies:
       typescript: '@typescript/typescript6@6.0.2'
-
-  ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2):
-    dependencies:
-      picomatch: 4.0.7
-      typescript: '@typescript/typescript6@6.0.2'
-    optional: true
 
   ts-pattern@5.9.2: {}
 
