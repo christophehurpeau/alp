@@ -73,8 +73,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node-auth
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       nightingale-app-console:
         specifier: 18.2.0
         version: 18.2.0
@@ -129,8 +129,8 @@ importers:
         specifier: npm:typescript@7.0.2
         version: typescript@7.0.2
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       router-segments:
         specifier: 13.0.0
         version: 13.0.0
@@ -233,8 +233,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       liwi-mongo:
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 15.2.0
+        version: 15.2.0
       router-segments:
         specifier: 13.0.0
         version: 13.0.0
@@ -2286,16 +2286,16 @@ packages:
     engines: {node: '>=22.22.1'}
     hasBin: true
 
-  liwi-mongo@13.4.0:
-    resolution: {integrity: sha512-xz7newpsOg5RBy30zhny77+2svxTDCRGwIhZEjRcO4b5eU55EccEVe8CjVd5S0zuDsF1OWnp1u/lkiU+lGsGKg==}
+  liwi-mongo@15.2.0:
+    resolution: {integrity: sha512-fhrGS4NbXd4/Rdkmme4Uikf/RlUuh/Lt9Q+3mtDA4iC2MVD88Dh5VZSWTjHgBUNKT2PHsFdfJmoo6oIk9v+Xjg==}
     engines: {node: '>=22.18.0'}
 
-  liwi-store@13.4.0:
-    resolution: {integrity: sha512-zLc63GQiq6qmnDT8ggfduSG0vn32g/MmNpsgo6xqJNulUJnP85LT+hyfzTOvFLufmQl86qViXdU+pBgI9JEf2w==}
+  liwi-store@15.1.0:
+    resolution: {integrity: sha512-cFyJd8OO+zvHJNx52Nap7D8BPS1JjRiQWlXRRCqoJeL4hWqHQl/tLw6JnvXQhCdNypU97CJ4m2b4U0sEgiu8QQ==}
     engines: {node: '>=22.18.0'}
 
-  liwi-subscribe-store@13.4.0:
-    resolution: {integrity: sha512-HGUWcKeFDwlWRYsfLl3EnwDJBLdTGuDGCD0EVdNKRbxsGGoFMy+taFRrjOFxkH2jXYWxKR7p8fGdlRI0NTW1TQ==}
+  liwi-subscribe-store@15.1.0:
+    resolution: {integrity: sha512-61/wGxIGLWWCw8WUk3tR6jwQNO9jb6lXYRqWUgW3uq1KrYYon7SSbqb4K1Vpm0Y4BcUm7o6Ia81KNELnOFRWdQ==}
     engines: {node: '>=22.18.0'}
 
   locate-path@6.0.0:
@@ -2423,8 +2423,8 @@ packages:
     resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
     engines: {node: '>=18'}
 
-  mingo@6.2.7:
-    resolution: {integrity: sha512-r+yKmrZ+6SjwGxSot+/3S8sP9+LCxWNueR6xppMx7BzV60OegjbeklWAf/UveyQi8PDW8g/mwrQSHZVY/5jBJQ==}
+  mingo@7.2.8:
+    resolution: {integrity: sha512-b17UoITSl4aT6/6EYHFwX4V3ljbWaEwb2hg7cWFQSZn2oW/V/eJCzmZUKbWZsSEMoxKfa/r/Q5x7nZE9L59iQA==}
 
   minimatch@11.0.10:
     resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
@@ -4670,11 +4670,11 @@ snapshots:
     optionalDependencies:
       yaml: 2.9.1
 
-  liwi-mongo@13.4.0:
+  liwi-mongo@15.2.0:
     dependencies:
-      liwi-store: 13.4.0
-      liwi-subscribe-store: 13.4.0
-      mingo: 6.2.7
+      liwi-store: 15.1.0
+      liwi-subscribe-store: 15.1.0
+      mingo: 7.2.8
       mongodb: 7.8.0
       nightingale-logger: 18.2.0
     transitivePeerDependencies:
@@ -4686,11 +4686,11 @@ snapshots:
       - snappy
       - socks
 
-  liwi-store@13.4.0: {}
+  liwi-store@15.1.0: {}
 
-  liwi-subscribe-store@13.4.0:
+  liwi-subscribe-store@15.1.0:
     dependencies:
-      liwi-store: 13.4.0
+      liwi-store: 15.1.0
 
   locate-path@6.0.0:
     dependencies:
@@ -4868,7 +4868,7 @@ snapshots:
     dependencies:
       mime-db: 1.54.0
 
-  mingo@6.2.7: {}
+  mingo@7.2.8: {}
 
   minimatch@11.0.10:
     dependencies:
