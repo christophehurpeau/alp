@@ -1,3 +1,10 @@
 {
-  "extends": ["config:js-lib", "github>christophehurpeau/renovate-presets"]
+  "extends": ["config:js-lib", "github>christophehurpeau/renovate-presets"],
+  "packageRules": [
+    {
+      "description": "alp-node owns the intl-messageformat version its consumers get (exposed through Translations): raises of its range are wanted and land like any minor or patch update (decided on 2026-12-05).",
+      "matchPackageNames": ["intl-messageformat"],
+      "matchUpdateTypes": ["minor", "patch"]
+    }
+  ]
 }
