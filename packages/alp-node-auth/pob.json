@@ -1,0 +1,55 @@
+{
+  "$schema": "../../node_modules/@pob/root/pob.schema.json",
+  "project": {
+    "type": "lib"
+  },
+  "lib": {
+    "testing": false,
+    "documentation": false,
+    "e2e": false
+  },
+  "build": {
+    "bundler": "rollup-esbuild",
+    "entries": ["index"],
+    "envs": [
+      {
+        "target": "node",
+        "version": "22",
+        "omitVersionInFileName": true
+      }
+    ],
+    "extraEntries": [
+      {
+        "directory": "strategies",
+        "name": "strategies/dropbox",
+        "types": "strategies/strategies.d.ts"
+      },
+      {
+        "directory": "strategies",
+        "name": "strategies/facebook",
+        "types": "strategies/strategies.d.ts"
+      },
+      {
+        "directory": "strategies",
+        "name": "strategies/foursquare",
+        "types": "strategies/strategies.d.ts"
+      },
+      {
+        "directory": "strategies",
+        "name": "strategies/github",
+        "types": "strategies/strategies.d.ts"
+      },
+      {
+        "directory": "strategies",
+        "name": "strategies/google",
+        "types": "strategies/strategies.d.ts"
+      },
+      {
+        "directory": "strategies",
+        "name": "strategies/slack",
+        "types": "strategies/strategies.d.ts"
+      }
+    ],
+    "typescript": true
+  }
+}
