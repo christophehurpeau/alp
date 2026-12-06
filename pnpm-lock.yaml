@@ -12,8 +12,8 @@ importers:
         specifier: 68.7.0
         version: 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       '@pob/eslint-config-typescript-react':
-        specifier: 68.8.0
-        version: 68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
+        specifier: 69.0.0
+        version: 69.0.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       '@pob/rollup-esbuild':
         specifier: 11.6.0
         version: 11.6.0(@typescript/typescript6@6.0.2)
@@ -927,8 +927,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@pob/eslint-config-typescript-react@68.8.0':
-    resolution: {integrity: sha512-0XQvzpKsp02M+vu7PQtHYww2UN62DjdqkBd4CokLvbMuPw00joiUbZvj89YRIM+1Fl6FcHiB8gvKLF7pjPkS6g==}
+  '@pob/eslint-config-typescript-react@69.0.0':
+    resolution: {integrity: sha512-XJ+rY+pf8D/OJQlJ6/TOoq4t9giV7jLxhPNjcbG3DeyODkIsNS7e7TtxTQUy8M4B2Mnq9lpA2oAxDTvwRuwXnw==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
     peerDependencies:
       eslint: ^10.14.0
@@ -3381,7 +3381,7 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.96.0':
     optional: true
 
-  '@pob/eslint-config-typescript-react@68.8.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)':
+  '@pob/eslint-config-typescript-react@69.0.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)':
     dependencies:
       '@pob/eslint-config': 68.7.0(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       eslint: 10.16.0
