@@ -19,7 +19,8 @@
   "files": [
     "src",
     "dist",
-    "strategies"
+    "strategies",
+    "!**/*.test.*"
   ],
   "type": "module",
   "sideEffects": false,
@@ -86,13 +87,13 @@
     "simple-oauth2": "^5.1.0"
   },
   "devDependencies": {
-    "@pob/rollup-esbuild": "11.6.0",
+    "@pob/rollup-esbuild": "12.0.0",
     "@types/node": "24.10.1",
     "@typescript/native": "npm:typescript@7.0.2",
     "alp-node": "workspace:*",
     "liwi-mongo": "15.2.0",
     "router-segments": "13.0.0",
-    "tsrs": "7.1.0-beta.tsrs8",
+    "tsrs": "7.1.0-beta.tsrs9",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
@@ -107,51 +108,5 @@
   },
   "engines": {
     "node": "^22.23.4 || ^24.22.1 || >=26.13.0"
-  },
-  "pob": {
-    "bundler": "rollup-esbuild",
-    "entries": [
-      "index"
-    ],
-    "envs": [
-      {
-        "target": "node",
-        "version": "22",
-        "omitVersionInFileName": true
-      }
-    ],
-    "extraEntries": [
-      {
-        "directory": "strategies",
-        "name": "strategies/dropbox",
-        "types": "strategies/strategies.d.ts"
-      },
-      {
-        "directory": "strategies",
-        "name": "strategies/facebook",
-        "types": "strategies/strategies.d.ts"
-      },
-      {
-        "directory": "strategies",
-        "name": "strategies/foursquare",
-        "types": "strategies/strategies.d.ts"
-      },
-      {
-        "directory": "strategies",
-        "name": "strategies/github",
-        "types": "strategies/strategies.d.ts"
-      },
-      {
-        "directory": "strategies",
-        "name": "strategies/google",
-        "types": "strategies/strategies.d.ts"
-      },
-      {
-        "directory": "strategies",
-        "name": "strategies/slack",
-        "types": "strategies/strategies.d.ts"
-      }
-    ],
-    "typescript": true
   }
 }
