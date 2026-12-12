@@ -39,8 +39,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       '@types/koa':
-        specifier: ^3.0.3
-        version: 3.0.3
+        specifier: ^3.0.4
+        version: 3.0.4
       alp-node:
         specifier: workspace:^
         version: link:../alp-node
@@ -144,8 +144,8 @@ importers:
   packages/alp-node:
     dependencies:
       '@types/koa':
-        specifier: ^3.0.3
-        version: 3.0.3
+        specifier: ^3.0.4
+        version: 3.0.4
       '@types/node':
         specifier: '>=22.0.0'
         version: 24.10.1
@@ -1287,8 +1287,8 @@ packages:
   '@types/koa-static@4.0.4':
     resolution: {integrity: sha512-j1AUzzl7eJYEk9g01hNTlhmipFh8RFbOQmaMNLvLcNNAkPw0bdTs3XTa3V045XFlrWN0QYnblbDJv2RzawTn6A==}
 
-  '@types/koa@3.0.3':
-    resolution: {integrity: sha512-TdtNEJ7sYSrFQcVuS2ySsVqnq5EyE3oJbnfFJvkC9UtGP4Kpem5KE7r+ivHIbIAQAofSqnlB5D3vkfYO69TQpg==}
+  '@types/koa@3.0.4':
+    resolution: {integrity: sha512-QaVU2sMLnt82PvkXq4jy6UP4aHEPHAhEMSUqNFdABVkYk6QOpKSsHNt6HeCeITt3mLS2t3SO5FKrvXRl+QM62w==}
 
   '@types/minimist@1.2.5':
     resolution: {integrity: sha512-hov8bUuiLiyFPGyFPE1lwWhmzYbirOXQNNo40+y3zow8aFVTeyn3VWL0VFFfdNddA8S4Vf0Tc062rzyNr7Paag==}
@@ -3682,23 +3682,23 @@ snapshots:
 
   '@types/koa-compose@3.2.9':
     dependencies:
-      '@types/koa': 3.0.3
+      '@types/koa': 3.0.4
 
   '@types/koa-compress@4.0.7':
     dependencies:
-      '@types/koa': 3.0.3
+      '@types/koa': 3.0.4
       '@types/node': 24.10.1
 
   '@types/koa-send@4.1.6':
     dependencies:
-      '@types/koa': 3.0.3
+      '@types/koa': 3.0.4
 
   '@types/koa-static@4.0.4':
     dependencies:
-      '@types/koa': 3.0.3
+      '@types/koa': 3.0.4
       '@types/koa-send': 4.1.6
 
-  '@types/koa@3.0.3':
+  '@types/koa@3.0.4':
     dependencies:
       '@types/accepts': 1.3.7
       '@types/content-disposition': 0.5.9

@@ -64,7 +64,7 @@
     "watch": "yarn clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
-    "@types/koa": "^3.0.3",
+    "@types/koa": "^3.0.4",
     "@types/node": ">=22.0.0",
     "error-html": "~0.4.1",
     "intl-messageformat": "^12.2.1",
