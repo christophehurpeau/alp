@@ -93,7 +93,7 @@
     "alp-node": "workspace:*",
     "liwi-mongo": "15.3.0",
     "router-segments": "13.0.0",
-    "tsrs": "7.1.0-beta.tsrs9",
+    "tsrs": "7.1.0-rc.1",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
