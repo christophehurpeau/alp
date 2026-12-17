@@ -48,7 +48,7 @@
     "@typescript/native": "npm:typescript@7.0.2",
     "alp-rollup-plugin-config": "workspace:*",
     "rollup": "4.69.3",
-    "tsrs": "7.1.0-rc.1",
+    "tsrs": "7.1.0-rc.4",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "engines": {
