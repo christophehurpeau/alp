@@ -19,3 +19,5 @@ nodeLinker: hoisted
 packages:
   - packages/*
 savePrefix: ^
+trustPolicy: no-downgrade
+trustPolicyExcludePrune: true
