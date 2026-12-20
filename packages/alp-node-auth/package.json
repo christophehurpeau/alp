@@ -83,7 +83,7 @@
     "@types/simple-oauth2": "^5.0.8",
     "cookies": "~0.9.2",
     "jsonwebtoken": "^9.0.3",
-    "nightingale-logger": "^18.2.0",
+    "nightingale-logger": "^18.3.0",
     "simple-oauth2": "^5.1.0"
   },
   "devDependencies": {

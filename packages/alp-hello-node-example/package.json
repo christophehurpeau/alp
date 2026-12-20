@@ -39,7 +39,7 @@
     "alp-node": "workspace:*",
     "alp-node-auth": "workspace:*",
     "liwi-mongo": "15.3.0",
-    "nightingale-app-console": "18.2.0",
+    "nightingale-app-console": "18.3.0",
     "nightingale-web-processor": "18.2.0",
     "router-segments": "13.0.0"
   },
