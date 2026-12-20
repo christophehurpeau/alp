@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.2.0](https://github.com/christophehurpeau/alp/compare/alp-node-auth%4014.1.0...alp-node-auth%4014.2.0) (2026-12-20)
+
+### Features
+
+* **deps:** update dependency liwi-mongo to v15 ([#745](https://github.com/christophehurpeau/alp/issues/745))
+* **deps:** update dependency liwi-mongo to v15.3.0 ([#777](https://github.com/christophehurpeau/alp/issues/777))
+
+Version bump for dependency: alp-node
+Version bump for dependency: alp-node
+
+
 ## [14.1.0](https://github.com/christophehurpeau/alp/compare/alp-node-auth%4014.0.0...alp-node-auth%4014.1.0) (2026-12-05)
 
 ### Features

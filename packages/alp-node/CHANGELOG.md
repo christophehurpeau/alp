@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [11.2.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.1.0...alp-node%4011.2.0) (2026-12-20)
+
+### Features
+
+* **deps:** update dependency intl-messageformat to ^12.2.1 ([#767](https://github.com/christophehurpeau/alp/issues/767))
+
+### Bug Fixes
+
+* **deps:** update dependency @types/koa to ^3.0.4 ([#780](https://github.com/christophehurpeau/alp/issues/780))
+* **deps:** update dependency @types/koa to ^3.0.6 ([#787](https://github.com/christophehurpeau/alp/issues/787))
+
 ## [11.1.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.0.0...alp-node%4011.1.0) (2026-12-05)
 
 ### Features
