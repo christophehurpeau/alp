@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.3.0](https://github.com/christophehurpeau/alp/compare/alp-body-parser%4013.2.0...alp-body-parser%4013.3.0) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update dependency koa to ^3.3.1 ([#793](https://github.com/christophehurpeau/alp/issues/793))
+
+Version bump for dependency: alp-node
+
+
 ## [13.2.0](https://github.com/christophehurpeau/alp/compare/alp-body-parser%4013.1.0...alp-body-parser%4013.2.0) (2026-12-20)
 
 ### Bug Fixes

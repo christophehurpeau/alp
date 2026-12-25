@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [11.3.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.2.0...alp-node%4011.3.0) (2026-12-25)
+
+### Features
+
+* **deps:** update dependency error-html to ~0.5.0 ([#799](https://github.com/christophehurpeau/alp/issues/799))
+* **deps:** update dependency intl-messageformat to v13 ([#797](https://github.com/christophehurpeau/alp/issues/797))
+* **deps:** update nightingale to v18.3.0 ([#791](https://github.com/christophehurpeau/alp/issues/791))
+
+### Bug Fixes
+
+* **deps:** update dependency intl-messageformat to ^12.2.2 ([#795](https://github.com/christophehurpeau/alp/issues/795))
+* **deps:** update dependency koa to ^3.3.1 ([#793](https://github.com/christophehurpeau/alp/issues/793))
+
 ## [11.2.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.1.0...alp-node%4011.2.0) (2026-12-20)
 
 ### Features

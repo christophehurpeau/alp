@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.3.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.2.0...alp-migrations%4013.3.0) (2026-12-25)
+
+### Features
+
+* **deps:** update nightingale to v18.3.0 ([#791](https://github.com/christophehurpeau/alp/issues/791))
+
+### Bug Fixes
+
+* **deps:** update dependency liwi-mongo to v15.3.1 ([#792](https://github.com/christophehurpeau/alp/issues/792))
+
+Version bump for dependency: alp-node
+
+
 ## [13.2.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.1.0...alp-migrations%4013.2.0) (2026-12-20)
 
 ### Features

@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.4.0](https://github.com/christophehurpeau/alp/compare/alp-rollup-plugin-config%404.3.0...alp-rollup-plugin-config%404.4.0) (2026-12-25)
+
+### Features
+
+* **alp-rollup-plugin-config:** accept rollup 5 ([#802](https://github.com/christophehurpeau/alp/issues/802))
+
+### Bug Fixes
+
+* **deps:** update dependency js-yaml to ^5.6.1 ([#796](https://github.com/christophehurpeau/alp/issues/796))
+
 ## [4.3.0](https://github.com/christophehurpeau/alp/compare/alp-rollup-plugin-config%404.2.0...alp-rollup-plugin-config%404.3.0) (2026-12-20)
 
 ### Features
