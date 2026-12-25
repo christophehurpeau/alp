@@ -76,8 +76,8 @@ importers:
         specifier: 15.3.0
         version: 15.3.0
       nightingale-app-console:
-        specifier: 18.2.0
-        version: 18.2.0
+        specifier: 18.3.0
+        version: 18.3.0
       nightingale-web-processor:
         specifier: 18.2.0
         version: 18.2.0
@@ -110,7 +110,7 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       nightingale-logger:
-        specifier: ^18.2.0
+        specifier: ^18.3.0
         version: 18.3.0
       semver:
         specifier: ^7.8.6
@@ -168,7 +168,7 @@ importers:
         specifier: ^1.2.8
         version: 1.2.8
       nightingale-logger:
-        specifier: ^18.2.0
+        specifier: ^18.3.0
         version: 18.3.0
       object-properties:
         specifier: ^10.0.0
@@ -214,7 +214,7 @@ importers:
         specifier: ^9.0.3
         version: 9.0.3
       nightingale-logger:
-        specifier: ^18.2.0
+        specifier: ^18.3.0
         version: 18.3.0
       simple-oauth2:
         specifier: ^5.1.0
@@ -1652,10 +1652,6 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
-  ansi-styles@6.2.3:
-    resolution: {integrity: sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==}
-    engines: {node: '>=12'}
-
   ansi-styles@7.0.0:
     resolution: {integrity: sha512-kKvt3m4uwzqL0wlkPd09CmljPJGOZZ4D0fP65sqFSvPkMRKhNi+74MgIJ5QxE6SxqB4t4KyUFGg8+n5zjo6hew==}
     engines: {node: '>=22'}
@@ -2431,16 +2427,12 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  nightingale-app-console@18.2.0:
-    resolution: {integrity: sha512-QrAKF8i73hi9amEKa1EtNSvxmKbyJNuSF3PQm0LQpTc8C8IxPTXNKUSJFrRlcxIm2V1Ece62RXRiMjR6I+6/1g==}
-    engines: {node: '>=22.18.0'}
+  nightingale-app-console@18.3.0:
+    resolution: {integrity: sha512-dPYM/tUcQ9ORlWBTRLuadEccOKk/Ph+LPuI5xn2AkD1aDJQt4w8lL0QWN4x46AuT9TFfXp3+V/3l1DWKsv8pBw==}
+    engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
 
   nightingale-levels@18.2.0:
     resolution: {integrity: sha512-kl3OKYQCWjcTvlTDgwBq2QcRajmEyD5VV9jf2sHF27SOgY/Fhf2YxSzeqFO6u+GSyU1uNMD9xg2N04949022aA==}
-    engines: {node: '>=22.18.0'}
-
-  nightingale-logger@18.2.0:
-    resolution: {integrity: sha512-ni7Qztw3bb2GTuNyyo0YxHEDaUNL14lP/fhJOjNFUqK8nc9ZGpBWmdp3+3MKrZbonEEvK7vkHo8ktTb+grqsOQ==}
     engines: {node: '>=22.18.0'}
 
   nightingale-logger@18.3.0:
@@ -2453,10 +2445,6 @@ packages:
 
   nightingale-web-processor@18.2.0:
     resolution: {integrity: sha512-LhSNDXK2DpgJTKqBKufCJCr+s5rvxlZ5Bd4qdlJKkkUqQQERKZvny9x0meUJnJyXv9AjJW8Thd3l4uw1KaVKNA==}
-    engines: {node: '>=22.18.0'}
-
-  nightingale@18.2.0:
-    resolution: {integrity: sha512-MGsxgfDURV6LOLc5joCtlD4HjraGQSZcdXz72O8NI+hEy838UhV+BT2bMy7asAB7cbwMfACZL7WyrqoLbHDwbg==}
     engines: {node: '>=22.18.0'}
 
   nightingale@18.3.0:
@@ -3935,8 +3923,6 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  ansi-styles@6.2.3: {}
-
   ansi-styles@7.0.0: {}
 
   argparse@3.0.4: {}
@@ -4728,18 +4714,12 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  nightingale-app-console@18.2.0:
+  nightingale-app-console@18.3.0:
     dependencies:
       '@types/node': 24.10.1
-      nightingale: 18.2.0
+      nightingale: 18.3.0
 
   nightingale-levels@18.2.0: {}
-
-  nightingale-logger@18.2.0:
-    dependencies:
-      '@types/node': 24.10.1
-      nightingale-levels: 18.2.0
-      nightingale-types: 18.2.0
 
   nightingale-logger@18.3.0:
     dependencies:
@@ -4754,14 +4734,6 @@ snapshots:
   nightingale-web-processor@18.2.0:
     dependencies:
       '@types/node': 24.10.1
-      nightingale-types: 18.2.0
-
-  nightingale@18.2.0:
-    dependencies:
-      '@types/node': 24.10.1
-      ansi-styles: 6.2.3
-      nightingale-levels: 18.2.0
-      nightingale-logger: 18.2.0
       nightingale-types: 18.2.0
 
   nightingale@18.3.0:
