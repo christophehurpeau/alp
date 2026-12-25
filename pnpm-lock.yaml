@@ -73,8 +73,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node-auth
       liwi-mongo:
-        specifier: 15.3.0
-        version: 15.3.0
+        specifier: 15.3.1
+        version: 15.3.1
       nightingale-app-console:
         specifier: 18.3.0
         version: 18.3.0
@@ -129,8 +129,8 @@ importers:
         specifier: npm:typescript@7.1.2
         version: typescript@7.1.2
       liwi-mongo:
-        specifier: 15.3.0
-        version: 15.3.0
+        specifier: 15.3.1
+        version: 15.3.1
       router-segments:
         specifier: 13.0.0
         version: 13.0.0
@@ -233,8 +233,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       liwi-mongo:
-        specifier: 15.3.0
-        version: 15.3.0
+        specifier: 15.3.1
+        version: 15.3.1
       router-segments:
         specifier: 13.0.0
         version: 13.0.0
@@ -2293,8 +2293,8 @@ packages:
     engines: {node: '>=22.22.1'}
     hasBin: true
 
-  liwi-mongo@15.3.0:
-    resolution: {integrity: sha512-E0HzJ3PsHy1zYfA9JMLal2mR5G4JaQlvl90Q8T4pXJ0w1/g2xJqttjkaUEDkYMlM5Uvsqm7Y7dVt/klT2jl+4Q==}
+  liwi-mongo@15.3.1:
+    resolution: {integrity: sha512-w3iKN5SlCKsptk68dWwWI8Cy68Frt860sTHY1l48yMsdJ6IkbA30OVRZoNBN6T/d32jcr//w+MOoX+WG7omXaA==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
 
   liwi-store@15.1.0:
@@ -2381,8 +2381,8 @@ packages:
     resolution: {integrity: sha512-ZoS07RoFqpKYQwAk59qmrx8+jJHNHU30UjlU96QktiGn1ltvDr+vCznLX5DiUBLEpMAHatHNWV1nM/74ul66kA==}
     engines: {node: '>=20.19.0'}
 
-  mongodb@7.10.0:
-    resolution: {integrity: sha512-BQuCo2KC+3iqWKYDJNMX3m/v5brHryW8HFzNLhZ0JVhfAxmAYd9n7bnFrbUj01vhQB6jc3EibillgxioT9ruxw==}
+  mongodb@7.10.1:
+    resolution: {integrity: sha512-U6YbQgk4cW3Rj0JfCK/aIqIYeJiQufvj4IsLPrNY4jNyBCbxkSkkiv+Jy5sEY6lx1iWSgKAbr2yS2EL1gTWOPg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       '@aws-sdk/credential-providers': ^3.806.0
@@ -4616,12 +4616,12 @@ snapshots:
     optionalDependencies:
       yaml: 2.9.1
 
-  liwi-mongo@15.3.0:
+  liwi-mongo@15.3.1:
     dependencies:
       liwi-store: 15.1.0
       liwi-subscribe-store: 15.1.0
       mingo: 7.2.8
-      mongodb: 7.10.0
+      mongodb: 7.10.1
       nightingale-logger: 18.3.0
     transitivePeerDependencies:
       - '@aws-sdk/credential-providers'
@@ -4696,7 +4696,7 @@ snapshots:
       '@types/whatwg-url': 13.0.0
       whatwg-url: 14.2.0
 
-  mongodb@7.10.0:
+  mongodb@7.10.1:
     dependencies:
       '@mongodb-js/saslprep': 1.6.1
       bson: 7.3.4
