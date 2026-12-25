@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [12.0.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.3.0...alp-node%4012.0.0) (2026-12-25)
+
+### ⚠ BREAKING CHANGES
+
+* **alp-node:** drop deprecated APIs and minimist ([#805](https://github.com/christophehurpeau/alp/issues/805))
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
+### Features
+
+* **alp-node:** drop deprecated APIs and minimist ([#805](https://github.com/christophehurpeau/alp/issues/805))
+
+### Miscellaneous Chores
+
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
 ## [11.3.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.2.0...alp-node%4011.3.0) (2026-12-25)
 
 ### Features

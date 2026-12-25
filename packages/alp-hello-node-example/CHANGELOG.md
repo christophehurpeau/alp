@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4014.3.0...alp-hello-node-example%4015.0.0) (2026-12-25)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
+### Miscellaneous Chores
+
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
+Version bump for dependency: alp-node
+Version bump for dependency: alp-node-auth
+Version bump for dependency: alp-rollup-plugin-config
+
+
 ## [14.3.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4014.2.0...alp-hello-node-example%4014.3.0) (2026-12-25)
 
 ### Features

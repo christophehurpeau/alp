@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.0.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.3.0...alp-migrations%4014.0.0) (2026-12-25)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
+### Miscellaneous Chores
+
+* **deps:** update @pob/root to 30.0.0 ([#803](https://github.com/christophehurpeau/alp/issues/803))
+* **deps:** update @pob/root to 30.2.0 and own dependencies ([#806](https://github.com/christophehurpeau/alp/issues/806))
+
+Version bump for dependency: alp-node
+
+
 ## [13.3.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.2.0...alp-migrations%4013.3.0) (2026-12-25)
 
 ### Features
