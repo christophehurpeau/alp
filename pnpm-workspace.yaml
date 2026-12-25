@@ -14,7 +14,14 @@ minimumReleaseAgeExclude:
   - nightingale-logger
   - nightingale-levels
   - nightingale-types
-  - router-segments@13.0.0
+  - liwi-mongo@16.0.0
+  - router-segments@14.0.0
+  - error-html@0.6.0
+  - object-properties@11.0.0
+  - liwi-store@16.0.0
+  - liwi-subscribe-store@16.0.0
+  - nightingale-app-console@19.0.0
+  - nightingale-web-processor@19.0.0
 nodeLinker: hoisted
 packages:
   - packages/*

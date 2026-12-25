@@ -32,20 +32,18 @@
     "lint:eslint": "pnpm --dir '../..' exec eslint --quiet 'packages/alp-hello-node-example'",
     "lint:oxlint": "pnpm --dir '../..' exec oxlint --quiet 'packages/alp-hello-node-example'",
     "start": "pnpm run clean:build && rollup --config rollup.config.mjs --watch",
-    "tsc": "tsrs",
-    "tsc:go": "tsc"
+    "tsc": "tsrs"
   },
   "dependencies": {
     "alp-node": "workspace:*",
     "alp-node-auth": "workspace:*",
-    "liwi-mongo": "15.3.1",
-    "nightingale-app-console": "18.3.0",
-    "nightingale-web-processor": "18.2.0",
-    "router-segments": "13.0.0"
+    "liwi-mongo": "16.0.0",
+    "nightingale-app-console": "19.0.0",
+    "nightingale-web-processor": "19.0.0",
+    "router-segments": "14.0.0"
   },
   "devDependencies": {
     "@pob/rollup-esbuild": "13.0.0",
-    "@typescript/native": "npm:typescript@7.1.2",
     "alp-rollup-plugin-config": "workspace:*",
     "rollup": "5.2.1",
     "tsrs": "7.1.0",

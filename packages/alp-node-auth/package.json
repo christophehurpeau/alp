@@ -75,7 +75,6 @@
     "lint:eslint": "pnpm --dir '../..' exec eslint --quiet 'packages/alp-node-auth'",
     "lint:oxlint": "pnpm --dir '../..' exec oxlint --quiet 'packages/alp-node-auth'",
     "tsc": "tsrs",
-    "tsc:go": "tsc",
     "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
@@ -83,23 +82,22 @@
     "@types/simple-oauth2": "^5.0.8",
     "cookies": "~0.9.2",
     "jsonwebtoken": "^9.0.3",
-    "nightingale-logger": "^18.3.0",
+    "nightingale-logger": "^19.0.0",
     "simple-oauth2": "^5.1.0"
   },
   "devDependencies": {
     "@pob/rollup-esbuild": "13.0.0",
     "@types/node": "24.10.1",
-    "@typescript/native": "npm:typescript@7.1.2",
     "alp-node": "workspace:*",
-    "liwi-mongo": "15.3.1",
-    "router-segments": "13.0.0",
+    "liwi-mongo": "16.0.0",
+    "router-segments": "14.0.0",
     "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
     "alp-node": "workspace:^",
-    "liwi-mongo": "^12.0.0 || ^13.0.0 || ^15.0.0",
-    "router-segments": "^11.0.0 || ^12.0.0 || ^13.0.0"
+    "liwi-mongo": "^16.0.0",
+    "router-segments": "^14.0.0"
   },
   "peerDependenciesMeta": {
     "router-segments": {

@@ -60,30 +60,28 @@
     "lint:eslint": "pnpm --dir '../..' exec eslint --quiet 'packages/alp-node'",
     "lint:oxlint": "pnpm --dir '../..' exec oxlint --quiet 'packages/alp-node'",
     "tsc": "tsrs",
-    "tsc:go": "tsc",
     "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
     "@types/koa": "^3.0.6",
     "@types/node": ">=24.0.0",
-    "error-html": "~0.5.0",
+    "error-html": "~0.6.0",
     "intl-messageformat": "^12.2.2 || ^13.0.0",
     "koa": "^3.3.1",
     "koa-compress": "^5.3.0",
     "koa-static": "^5.0.0",
-    "nightingale-logger": "^18.3.0",
-    "object-properties": "^10.0.0"
+    "nightingale-logger": "^19.0.0",
+    "object-properties": "^11.0.0"
   },
   "devDependencies": {
     "@pob/rollup-esbuild": "13.0.0",
     "@types/koa-compress": "4.0.7",
     "@types/koa-static": "4.0.4",
-    "@typescript/native": "npm:typescript@7.1.2",
     "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
-    "router-segments": "^11.0.0 || ^12.0.0 || ^13.0.0"
+    "router-segments": "^14.0.0"
   },
   "peerDependenciesMeta": {
     "router-segments": {
