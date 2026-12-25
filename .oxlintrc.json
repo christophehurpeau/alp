@@ -34,6 +34,7 @@
     "**/.next/",
     "**/.tamagui/",
     "**/.expo/",
+    "**/.claude/worktrees/",
     "**/*.d.ts",
     "/rollup.config.mjs"
   ]

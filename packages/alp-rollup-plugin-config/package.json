@@ -38,19 +38,19 @@
   "scripts": {
     "build": "pnpm run clean:build && rollup --config rollup.config.mjs && pnpm run build:definitions",
     "build:definitions": "tsrs -p tsconfig.json",
+    "clean": "pnpm run clean:build",
     "clean:build": "pob-esbuild-clean-out dist",
     "lint": "pnpm run lint:oxlint && pnpm run lint:eslint",
     "lint:eslint": "pnpm --dir '../..' exec eslint --quiet 'packages/alp-rollup-plugin-config'",
     "lint:oxlint": "pnpm --dir '../..' exec oxlint --quiet 'packages/alp-rollup-plugin-config'",
     "tsc": "tsrs",
-    "tsc:go": "tsc"
+    "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
     "js-yaml": "^5.6.1"
   },
   "devDependencies": {
     "@pob/rollup-esbuild": "13.0.0",
-    "@typescript/native": "npm:typescript@7.1.2",
     "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
