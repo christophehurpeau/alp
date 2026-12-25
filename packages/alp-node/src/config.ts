@@ -1,8 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
-import minimist from "minimist";
+import { parseArgv } from "./parseArgv";
 import type { ConfigValues, NodeConfig, PackageConfig } from "./types";
-
-const argv = minimist(process.argv.slice(2));
 
 type ConfigRecord = Record<string, unknown>;
 
@@ -39,6 +37,14 @@ export class Config {
   loadSync(options: ConfigOptions = {}): Config & NodeConfig {
     const env = process.env.CONFIG_ENV || process.env.NODE_ENV || "development";
     const { argv: argvOverrides = [], packageConfig, version } = options;
+    const argv = parseArgv(process.argv.slice(2), [
+      "port",
+      "version",
+      "socket",
+      "socket-path",
+      "socketPath",
+      ...argvOverrides,
+    ]);
     this.packageConfig = packageConfig;
 
     const config = _loadConfigSync(this._dirname, "common");
@@ -68,7 +74,7 @@ export class Config {
     if (socketPath) {
       config.socketPath = socketPath;
     } else if (argv.port) {
-      config.port = argv.port;
+      config.port = Number(argv.port);
       delete config.socketPath;
     } else if (process.env.PORT) {
       config.port = Number(process.env.PORT);
@@ -79,8 +85,11 @@ export class Config {
       const splitted = key.split(".");
       const value =
         splitted.length > 0 &&
-        // oxlint-disable-next-line typescript/no-unsafe-return, unicorn/no-array-reduce
-        splitted.reduce((config, partialKey) => config[partialKey], argv);
+        // oxlint-disable-next-line unicorn/no-array-reduce
+        splitted.reduce<any>(
+          (config, partialKey) => config?.[partialKey],
+          argv,
+        );
       if (value !== undefined) {
         const last = splitted.pop()!;
         const v =
