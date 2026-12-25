@@ -164,9 +164,6 @@ importers:
       koa-static:
         specifier: ^5.0.0
         version: 5.0.0
-      minimist:
-        specifier: ^1.2.8
-        version: 1.2.8
       nightingale-logger:
         specifier: ^18.3.0
         version: 18.3.0
@@ -186,9 +183,6 @@ importers:
       '@types/koa-static':
         specifier: 4.0.4
         version: 4.0.4
-      '@types/minimist':
-        specifier: 1.2.5
-        version: 1.2.5
       '@typescript/native':
         specifier: npm:typescript@7.1.2
         version: typescript@7.1.2
@@ -1262,9 +1256,6 @@ packages:
 
   '@types/koa@3.0.6':
     resolution: {integrity: sha512-DE+pHreOjYRFbEFpbZ0uWADh2EW6j0iKJzCTvnuGMouq6LX4fUL5nXp5gUqkAAG0yZBLE/uNN06Gpip2dwjPrw==}
-
-  '@types/minimist@1.2.5':
-    resolution: {integrity: sha512-hov8bUuiLiyFPGyFPE1lwWhmzYbirOXQNNo40+y3zow8aFVTeyn3VWL0VFFfdNddA8S4Vf0Tc062rzyNr7Paag==}
 
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
@@ -2365,9 +2356,6 @@ packages:
   minimatch@11.0.18:
     resolution: {integrity: sha512-sL8R+gWZvASkF/qbV/71se5RXpyx5SkNvOZbJUVQX5fHHVnuMKJ5nm3l+pAyr+nlaYuKdRJLikWQDD4w324DvA==}
     engines: {node: 20 || >=22}
-
-  minimist@1.2.8:
-    resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
   mongodb-connection-string-url@7.0.2:
     resolution: {integrity: sha512-ZoS07RoFqpKYQwAk59qmrx8+jJHNHU30UjlU96QktiGn1ltvDr+vCznLX5DiUBLEpMAHatHNWV1nM/74ul66kA==}
@@ -3602,8 +3590,6 @@ snapshots:
       '@types/koa-compose': 3.2.9
       '@types/node': 24.10.1
 
-  '@types/minimist@1.2.5': {}
-
   '@types/ms@2.1.0': {}
 
   '@types/node@14.18.30': {}
@@ -4658,8 +4644,6 @@ snapshots:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.9
       brace-expansion: 5.0.12
-
-  minimist@1.2.8: {}
 
   mongodb-connection-string-url@7.0.2:
     dependencies:

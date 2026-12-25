@@ -10,10 +10,6 @@ export interface AlpParamsContext {
   validParams: ParamValueFromContext;
   namedRouteParam: (name: string) => string | undefined;
   otherRouteParam: (position: number) => string | undefined;
-  /** @deprecated use namedRouteParam */
-  namedParam: never;
-  /** @deprecated use otherRouteParam */
-  otherParam: never;
   queryParam: (name: string) => string | undefined;
   bodyParam: <T>(name: string) => T | undefined;
 }
