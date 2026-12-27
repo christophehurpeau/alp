@@ -9,6 +9,7 @@ import { addConfig, appLogger } from "nightingale-app-console";
 // eslint-disable-next-line import-x/no-unresolved
 import webProcessor from "nightingale-web-processor";
 import createRouter from "./createRouter";
+import { mongoConnection } from "./db/mongo";
 import type { User } from "./db/user";
 import { usersManager } from "./db/user";
 
@@ -41,6 +42,11 @@ addConfig(
   },
   true,
 );
+// nightingale-app-console logs the rejection instead of letting node exit with an error
+await mongoConnection.getConnection().catch((error: unknown) => {
+  process.exitCode = 1;
+  throw error;
+});
 await app.start(() => {
   app.use((ctx, next) => {
     ctx.logger = appLogger.context({ request: ctx.req });
