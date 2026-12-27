@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.1.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4015.0.0...alp-hello-node-example%4015.1.0) (2026-12-27)
+
+### Features
+
+* **deps:** accept liwi-mongo 17 ([#807](https://github.com/christophehurpeau/alp/issues/807))
+
+Version bump for dependency: alp-node-auth
+
+
 ## [15.0.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4014.3.0...alp-hello-node-example%4015.0.0) (2026-12-25)
 
 ### ⚠ BREAKING CHANGES

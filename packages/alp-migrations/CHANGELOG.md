@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.1.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4014.0.0...alp-migrations%4014.1.0) (2026-12-27)
+
+### Features
+
+* **deps:** accept liwi-mongo 17 ([#807](https://github.com/christophehurpeau/alp/issues/807))
+
 ## [14.0.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4013.3.0...alp-migrations%4014.0.0) (2026-12-25)
 
 ### ⚠ BREAKING CHANGES

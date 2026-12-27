@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.1.0](https://github.com/christophehurpeau/alp/compare/alp-node-auth%4015.0.0...alp-node-auth%4015.1.0) (2026-12-27)
+
+### Features
+
+* **deps:** accept liwi-mongo 17 ([#807](https://github.com/christophehurpeau/alp/issues/807))
+
 ## [15.0.0](https://github.com/christophehurpeau/alp/compare/alp-node-auth%4014.3.0...alp-node-auth%4015.0.0) (2026-12-25)
 
 ### ⚠ BREAKING CHANGES
