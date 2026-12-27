@@ -52,13 +52,13 @@
     "@pob/rollup-esbuild": "13.0.0",
     "@types/node": "24.10.1",
     "@types/semver": "7.8.0",
-    "liwi-mongo": "16.0.0",
+    "liwi-mongo": "17.0.0",
     "router-segments": "14.0.0",
     "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
-    "liwi-mongo": "^16.0.0",
+    "liwi-mongo": "^16.0.0 || ^17.0.0",
     "router-segments": "^14.0.0"
   },
   "engines": {
