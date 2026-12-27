@@ -2,6 +2,11 @@
   personal exploration and framework for node and browser
 </h1>
 
+<p align="center">
+  <a href="https://github.com/christophehurpeau/alp/actions/workflows/reviewtools.yml"><img src="https://reviewtools.chapplications.com/api/badges/github/christophehurpeau/alp/coverage.svg?project=alp" alt="coverage"></a>
+  <a href="https://github.com/christophehurpeau/alp/actions/workflows/reviewtools.yml"><img src="https://reviewtools.chapplications.com/api/badges/github/christophehurpeau/alp/size.svg?project=alp" alt="bundle size"></a>
+</p>
+
 <h3>📦 Packages</h3>
 
 This repository is a monorepo using workspaces.

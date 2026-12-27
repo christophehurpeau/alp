@@ -1,27 +1,31 @@
 allowBuilds:
   esbuild: true
   unrs-resolver: true
-dedupePeerDependents: true
 minimumReleaseAge: 3600
 minimumReleaseAgeExclude:
   - "@pob/*"
-  - pob
   - pob-dependencies
   - check-package-dependencies
-  - alouette
-  - alouette-icons
+  - pnpm-dedup
+  - pm-dedup-core
+  - error-html
+  - router-segments
+  - object-properties
+  - rollup-config-external-dependencies
   - nightingale
-  - nightingale-logger
+  - nightingale-app-console
   - nightingale-levels
+  - nightingale-logger
   - nightingale-types
-  - liwi-mongo@17.0.0
-  - router-segments@14.0.0
-  - error-html@0.6.0
-  - object-properties@11.0.0
-  - liwi-store@17.0.0
-  - liwi-subscribe-store@17.0.0
-  - nightingale-app-console@19.0.0
-  - nightingale-web-processor@19.0.0
+  - nightingale-web-processor
+  - alp-node
+  - alp-node-auth
+  - alp-rollup-plugin-config
+  - liwi-mongo
+  - liwi-store
+  - liwi-subscribe-store
+  - "@reviewtools/cli"
+  - "@reviewtools/shared"
 nodeLinker: hoisted
 packages:
   - packages/*
