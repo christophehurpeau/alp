@@ -76,11 +76,11 @@ importers:
         specifier: 17.0.0
         version: 17.0.0
       nightingale-app-console:
-        specifier: 19.0.0
-        version: 19.0.0
+        specifier: 19.0.1
+        version: 19.0.1
       nightingale-web-processor:
-        specifier: 19.0.0
-        version: 19.0.0
+        specifier: 19.0.1
+        version: 19.0.1
       router-segments:
         specifier: 14.0.0
         version: 14.0.0
@@ -107,7 +107,7 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       nightingale-logger:
-        specifier: ^19.0.0
+        specifier: ^19.0.1
         version: 19.0.1
       semver:
         specifier: ^7.8.6
@@ -159,7 +159,7 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       nightingale-logger:
-        specifier: ^19.0.0
+        specifier: ^19.0.1
         version: 19.0.1
       object-properties:
         specifier: ^11.0.0
@@ -199,7 +199,7 @@ importers:
         specifier: ^9.0.3
         version: 9.0.3
       nightingale-logger:
-        specifier: ^19.0.0
+        specifier: ^19.0.1
         version: 19.0.1
       simple-oauth2:
         specifier: ^5.1.0
@@ -2243,40 +2243,24 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  nightingale-app-console@19.0.0:
-    resolution: {integrity: sha512-eW/JN8KOmLpB668tSCSZeORKKA55ukZATVlszhy9ERRqUrEp/J+MYLan+jb54gVySzRprWaIk9gDKkI3GcZWig==}
-    engines: {node: ^24.24.0 || >=26.15.0}
-
-  nightingale-levels@19.0.0:
-    resolution: {integrity: sha512-Y5sQEaWgZN33OzvDLK6u5sYuVvr5iyCpJLQvmmXFS1jkLTa/k2xlclYbBgG9DOUsks1O9M9uO+vwoUxVsyAzpA==}
+  nightingale-app-console@19.0.1:
+    resolution: {integrity: sha512-0t9dpKI9NMNfZ9vlXYXNIqsLjVHDQR2FEG3OOtOcGkJWP0QxzXZGFnl3W054xpMi3TsmDtmvn33fiVNdKWvxNQ==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   nightingale-levels@19.0.1:
     resolution: {integrity: sha512-ayR/v4O4D4CR8VKxD9ZD/+LgCxKxHK4NGBhI4Oa3MBNEGFU3j4KO39CVGfav3GQWCaK5/dZr28vs9cl6DUIStw==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
-  nightingale-logger@19.0.0:
-    resolution: {integrity: sha512-yltS+E0c6ljigL3Vvl7G50HZ3MfW8PntVaIwI8tJ+omQu+XeRWWLqtaJRX3FQcWhTCYTQdpp3CLsOE5pxeZ2fQ==}
-    engines: {node: ^24.24.0 || >=26.15.0}
-
   nightingale-logger@19.0.1:
     resolution: {integrity: sha512-j53Lov4jV1BNuyqV9DNL1dD6OvoM8JfyWTDOOaeRF2DV9XYF8OtIlAWCawVBRw5Fmn3otwgcEaEOzOHb1Fnr+Q==}
-    engines: {node: ^24.24.0 || >=26.15.0}
-
-  nightingale-types@19.0.0:
-    resolution: {integrity: sha512-BoKo6+gKoJ9YKUFj3HJ10hL6XohrIwDZpzuEg3zxyF12X9M6rHV/ORABNkMeh45HG40q+mVae5kDgaQsjHWk0A==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   nightingale-types@19.0.1:
     resolution: {integrity: sha512-22AS2nM5vkfrkPZWXw5YyO+J6CXEYbHCJdd7IFUNaGe9GLINjIZGX95MpEiqsk0XF0hL7P8PZUwMVEbgvfkL3Q==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
-  nightingale-web-processor@19.0.0:
-    resolution: {integrity: sha512-3IYQxzQ30j8Gs49U/+AQRWgt1CfTS4o+rF4knTh/FHlt3+8KFyWHe0l8p+Y1u1ZgJIXspbw2vf1sWO6Nzh77GA==}
-    engines: {node: ^24.24.0 || >=26.15.0}
-
-  nightingale@19.0.0:
-    resolution: {integrity: sha512-DLmEHXIUOCQcMD6VsZNB4QBsEnpopekMOueuKByt9F6KKgXKS6QNHKSC9PrbKkSAJ2dvwY7BmLlzSsrzJTA+pw==}
+  nightingale-web-processor@19.0.1:
+    resolution: {integrity: sha512-HCJTzreUMngwcD+GJZa2+sjkGiRH314gvIm+W/MYLlNe8w04HuIMlY9/vA7+SGRH297ak/BlNKW9EkQdk0Yfpw==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   nightingale@19.0.1:
@@ -4426,20 +4410,12 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  nightingale-app-console@19.0.0:
+  nightingale-app-console@19.0.1:
     dependencies:
       '@types/node': 24.10.1
-      nightingale: 19.0.0
-
-  nightingale-levels@19.0.0: {}
+      nightingale: 19.0.1
 
   nightingale-levels@19.0.1: {}
-
-  nightingale-logger@19.0.0:
-    dependencies:
-      '@types/node': 24.10.1
-      nightingale-levels: 19.0.0
-      nightingale-types: 19.0.0
 
   nightingale-logger@19.0.1:
     dependencies:
@@ -4447,26 +4423,14 @@ snapshots:
       nightingale-levels: 19.0.1
       nightingale-types: 19.0.1
 
-  nightingale-types@19.0.0:
-    dependencies:
-      nightingale-levels: 19.0.0
-
   nightingale-types@19.0.1:
     dependencies:
       nightingale-levels: 19.0.1
 
-  nightingale-web-processor@19.0.0:
+  nightingale-web-processor@19.0.1:
     dependencies:
       '@types/node': 24.10.1
-      nightingale-types: 19.0.0
-
-  nightingale@19.0.0:
-    dependencies:
-      '@types/node': 24.10.1
-      ansi-styles: 7.0.0
-      nightingale-levels: 19.0.0
-      nightingale-logger: 19.0.0
-      nightingale-types: 19.0.0
+      nightingale-types: 19.0.1
 
   nightingale@19.0.1:
     dependencies:
