@@ -73,8 +73,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node-auth
       liwi-mongo:
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.0.1
+        version: 17.0.1
       nightingale-app-console:
         specifier: 19.0.1
         version: 19.0.1
@@ -123,8 +123,8 @@ importers:
         specifier: 7.8.0
         version: 7.8.0
       liwi-mongo:
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.0.1
+        version: 17.0.1
       router-segments:
         specifier: 14.0.0
         version: 14.0.0
@@ -215,8 +215,8 @@ importers:
         specifier: workspace:*
         version: link:../alp-node
       liwi-mongo:
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.0.1
+        version: 17.0.1
       router-segments:
         specifier: 14.0.0
         version: 14.0.0
@@ -2112,8 +2112,8 @@ packages:
     engines: {node: '>=22.22.1'}
     hasBin: true
 
-  liwi-mongo@17.0.0:
-    resolution: {integrity: sha512-AIjFHagv38xDKgcSretmmaCduEU/jo9Q22kiFb1VWtAhF2wTmFCtfmvNlVcmjbiY095W3HAJkOLegPP6kj3VLg==}
+  liwi-mongo@17.0.1:
+    resolution: {integrity: sha512-tRV0rEBYs581yfpq1cx6Vhavk7WIT2MbfoCHJD7E2lDhjYk4tFEmI8+C6GhvV+hPabpONOcNhzxlXpE1m2iDsw==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   liwi-store@17.0.0:
@@ -4314,7 +4314,7 @@ snapshots:
     optionalDependencies:
       yaml: 2.9.1
 
-  liwi-mongo@17.0.0:
+  liwi-mongo@17.0.1:
     dependencies:
       liwi-store: 17.0.0
       liwi-subscribe-store: 17.0.0
