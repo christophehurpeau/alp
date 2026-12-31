@@ -81,7 +81,7 @@
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "peerDependencies": {
-    "router-segments": "^14.0.0"
+    "router-segments": "^15.0.0"
   },
   "peerDependenciesMeta": {
     "router-segments": {
