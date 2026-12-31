@@ -86,7 +86,7 @@
     "simple-oauth2": "^5.1.0"
   },
   "devDependencies": {
-    "@pob/rollup-esbuild": "13.0.0",
+    "@pob/rollup-esbuild": "13.1.0",
     "@types/node": "24.10.1",
     "alp-node": "workspace:*",
     "liwi-mongo": "17.0.1",
