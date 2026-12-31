@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4014.1.0...alp-migrations%4015.0.0) (2026-12-31)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Features
+
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Bug Fixes
+
+* **deps:** update dependency liwi-mongo to v17.0.1 ([#804](https://github.com/christophehurpeau/alp/issues/804))
+* **deps:** update nightingale to v19.0.1 ([#810](https://github.com/christophehurpeau/alp/issues/810))
+
+Version bump for dependency: alp-node
+
+
 ## [14.1.0](https://github.com/christophehurpeau/alp/compare/alp-migrations%4014.0.0...alp-migrations%4014.1.0) (2026-12-27)
 
 ### Features

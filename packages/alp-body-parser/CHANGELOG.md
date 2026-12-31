@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.0](https://github.com/christophehurpeau/alp/compare/alp-body-parser%4014.0.0...alp-body-parser%4015.0.0) (2026-12-31)
+
+Version bump for dependency: alp-node
+
+
 ## [14.0.0](https://github.com/christophehurpeau/alp/compare/alp-body-parser%4013.3.0...alp-body-parser%4014.0.0) (2026-12-25)
 
 ### ⚠ BREAKING CHANGES

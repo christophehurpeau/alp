@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.0.0](https://github.com/christophehurpeau/alp/compare/alp-node%4012.0.0...alp-node%4013.0.0) (2026-12-31)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Features
+
+* **deps:** update dependency error-html to ~0.7.1 ([#815](https://github.com/christophehurpeau/alp/issues/815))
+* **deps:** update dependency object-properties to v12 ([#816](https://github.com/christophehurpeau/alp/issues/816))
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Bug Fixes
+
+* **deps:** update nightingale to v19.0.1 ([#810](https://github.com/christophehurpeau/alp/issues/810))
+
 ## [12.0.0](https://github.com/christophehurpeau/alp/compare/alp-node%4011.3.0...alp-node%4012.0.0) (2026-12-25)
 
 ### ⚠ BREAKING CHANGES

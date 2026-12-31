@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [16.0.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4015.1.0...alp-hello-node-example%4016.0.0) (2026-12-31)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Features
+
+* **deps:** update dependency router-segments to v15 ([#818](https://github.com/christophehurpeau/alp/issues/818))
+
+### Bug Fixes
+
+* **deps:** update dependency liwi-mongo to v17.0.1 ([#804](https://github.com/christophehurpeau/alp/issues/804))
+* **deps:** update nightingale to v19.0.1 ([#810](https://github.com/christophehurpeau/alp/issues/810))
+
+Version bump for dependency: alp-node
+Version bump for dependency: alp-node-auth
+
+
 ## [15.1.0](https://github.com/christophehurpeau/alp/compare/alp-hello-node-example%4015.0.0...alp-hello-node-example%4015.1.0) (2026-12-27)
 
 ### Features
