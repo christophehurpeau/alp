@@ -162,8 +162,8 @@ importers:
         specifier: ^19.0.1
         version: 19.0.1
       object-properties:
-        specifier: ^11.0.0
-        version: 11.0.0
+        specifier: ^12.0.0
+        version: 12.0.0
       router-segments:
         specifier: ^14.0.0
         version: 14.0.0
@@ -2275,8 +2275,8 @@ packages:
     resolution: {integrity: sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew==}
     engines: {node: '>= 0.4'}
 
-  object-properties@11.0.0:
-    resolution: {integrity: sha512-xexrlLnteL+z3lcKI26RIw1Ma3ksFUu7ul2emGl9HntKHhp6Vu3Rdx4BHDnYxCx/hQfwDUTTNPpmLFsL9GPaGQ==}
+  object-properties@12.0.0:
+    resolution: {integrity: sha512-ubeSeSvKpWvMXBtuctXiJWK8J39at8O6r2NBrxTa3VUPuhLH8SDNkW/w9e5RxAo98nosjvgbzG1Hee8SAiKvLg==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   on-finished@2.4.2:
@@ -4444,7 +4444,7 @@ snapshots:
 
   object-inspect@1.13.4: {}
 
-  object-properties@11.0.0: {}
+  object-properties@12.0.0: {}
 
   on-finished@2.4.2:
     dependencies:
