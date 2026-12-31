@@ -89,7 +89,7 @@
     "@pob/rollup-esbuild": "13.0.0",
     "@types/node": "24.10.1",
     "alp-node": "workspace:*",
-    "liwi-mongo": "17.0.0",
+    "liwi-mongo": "17.0.1",
     "router-segments": "14.0.0",
     "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"

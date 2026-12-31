@@ -37,7 +37,7 @@
   "dependencies": {
     "alp-node": "workspace:*",
     "alp-node-auth": "workspace:*",
-    "liwi-mongo": "17.0.0",
+    "liwi-mongo": "17.0.1",
     "nightingale-app-console": "19.0.1",
     "nightingale-web-processor": "19.0.1",
     "router-segments": "14.0.0"
