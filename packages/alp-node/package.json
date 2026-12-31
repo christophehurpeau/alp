@@ -65,7 +65,7 @@
   "dependencies": {
     "@types/koa": "^3.0.6",
     "@types/node": ">=24.0.0",
-    "error-html": "~0.6.0",
+    "error-html": "~0.7.1",
     "intl-messageformat": "^12.2.2 || ^13.0.0",
     "koa": "^3.3.1",
     "koa-compress": "^5.3.0",
