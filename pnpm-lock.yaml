@@ -144,8 +144,8 @@ importers:
         specifier: '>=24.0.0'
         version: 24.10.1
       error-html:
-        specifier: ~0.6.0
-        version: 0.6.0
+        specifier: ~0.7.1
+        version: 0.7.1
       intl-messageformat:
         specifier: ^12.2.2 || ^13.0.0
         version: 13.0.0
@@ -1704,8 +1704,8 @@ packages:
     resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
     engines: {node: '>=20.19.0'}
 
-  error-html@0.6.0:
-    resolution: {integrity: sha512-ep5BXJGKPZ6eHQxuDXd7JCutCehuZckxVjgiYeM3ADf8JnuYKDRCNw/p5uE/F5+y19xD1Uy5qUsZKM7iMPUjNQ==}
+  error-html@0.7.1:
+    resolution: {integrity: sha512-tMndSilR5rnttTvBYTj38lOIBPSIdESLeySe+MUBtFz+sddc+CEgYb8a7ichHp4tk1Sg+RheyTkxCLLK371e+w==}
     engines: {node: ^24.24.0 || >=26.15.0}
 
   errorstacks@2.4.2:
@@ -3807,7 +3807,7 @@ snapshots:
 
   entities@9.0.0: {}
 
-  error-html@0.6.0:
+  error-html@0.7.1:
     dependencies:
       errorstacks: 2.4.2
       escape-goat: 4.0.0
